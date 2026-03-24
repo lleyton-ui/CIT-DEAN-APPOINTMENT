@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensures the parent containers fill the entire browser viewport 
+  and removes default white margins on the sides of the screen.
+*/
+html, 
+body, 
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  min-height: 100vh;
+  /* Use the slate-50/100 color as a base for the entire window */
+  background-color: #f8fafc; 
+}
+
+/* Smooth font rendering 
+*/
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Forces the React entry point to be a flex container 
+  to support the min-h-screen layout in App.jsx
+*/
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Prevents horizontal scrollbars if elements slightly overflow 
+*/
+* {
+  box-sizing: border-box;
+}
